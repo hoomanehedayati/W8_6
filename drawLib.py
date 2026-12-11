@@ -21,4 +21,5 @@ def drawCircle(PDwg, centerX, centerY, radius, color, stroke):
 
 
 def saveSvg(PDwg, filename):
-    PDwg.saveas(filename, pretty=True)
+    PDwg.filename = filename
+    PDwg.save(pretty=True, indent=2)
